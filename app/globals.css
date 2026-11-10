@@ -104,18 +104,6 @@ body {
   text-align: center;
   background: radial-gradient(ellipse at 50% 42%, #14253a 0%, var(--navy) 62%);
 }
-.maintenance-mark {
-  display: grid;
-  place-items: center;
-  width: 3.5rem;
-  aspect-ratio: 1;
-  margin-bottom: 2.5rem;
-  border: 1px solid rgba(34, 211, 238, .45);
-  color: var(--cyan-l);
-  font-family: var(--font-syne), sans-serif;
-  font-size: 1.75rem;
-  font-weight: 800;
-}
 .maintenance-label {
   margin-bottom: 1rem;
   color: var(--cyan-l);
