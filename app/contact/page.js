@@ -17,17 +17,14 @@ export default function ContactPage() {
       >
         <div className="contact-layout">
           <div className="contact-card">
-            <p>Reach us at <a href={`mailto:${contactDetails.email}`}>{contactDetails.email}</a> for a discovery conversation.</p>
-            <p style={{ marginTop: '0.5rem' }}><strong>Phone:</strong> <a href={`tel:${contactDetails.phone}`}>{contactDetails.phone}</a></p>
-            <p style={{ marginTop: '0.75rem', whiteSpace: 'pre-line' }}><strong>Office:</strong><br />{contactDetails.address}</p>
-            <p style={{ marginTop: '1rem' }}>Prefer a meeting? Book a free 30-minute discovery call and we'll prepare a short technical proposal.</p>
+            <p style={{ marginTop: '1rem' }}>Book a free 30-minute discovery call and we'll prepare a short technical proposal.</p>
             <div className="cta-actions" style={{ justifyContent: 'flex-start', marginTop: '1.5rem' }}>
-              <a href={`mailto:${contactDetails.email}`} className="btn-primary" aria-label="Book a free discovery call via email">{contactDetails.ctaLabel}</a>
+              <a href="#contact-form" className="btn-primary">{contactDetails.ctaLabel}</a>
               <Link href="/services" className="btn-ghost">View Services</Link>
             </div>
           </div>
 
-          <aside>
+          <aside id="contact-form">
             <h3 style={{ marginBottom: '0.75rem' }}>Contact Us</h3>
             <ContactForm />
           </aside>
