@@ -95,6 +95,46 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
 }
+.maintenance-page {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 2rem;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 42%, #14253a 0%, var(--navy) 62%);
+}
+.maintenance-mark {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  aspect-ratio: 1;
+  margin-bottom: 2.5rem;
+  border: 1px solid rgba(34, 211, 238, .45);
+  color: var(--cyan-l);
+  font-family: var(--font-syne), sans-serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+.maintenance-label {
+  margin-bottom: 1rem;
+  color: var(--cyan-l);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.maintenance-page h1 {
+  font-family: var(--font-syne), sans-serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.05;
+}
+.maintenance-copy {
+  max-width: 32rem;
+  margin-top: 1.25rem;
+  color: var(--slate-l);
+  font-size: 1.05rem;
+}
 main { min-height: 100vh; }
 nav {
   position: fixed; inset: 0 0 auto 0; z-index: 100;
