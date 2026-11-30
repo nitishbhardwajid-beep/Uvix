@@ -18,14 +18,9 @@ export default function CustomContactPage() {
 
           <aside>
             <div style={{ padding: '1.5rem', border: '1px solid var(--slate-l)', borderRadius: 6, background: '#fff' }}>
-              <h3>BARYONS SOFTWARE SOLUTIONS</h3>
               <address style={{ whiteSpace: 'pre-line', marginTop: '0.75rem' }}>
-                Cabin #9, 4th Floor, AJ Coworking and Study Space,
-                ASR Avenue, Kasavanahalli, Choodasandra
-                Bangalore – 560035, Karnataka, India
+                Choodasandraangalore – 560035, Karnataka, India
               </address>
-
-              <p style={{ marginTop: '1rem' }}><strong>Phone:</strong><br />{contactDetails.phone}</p>
               <p style={{ marginTop: '0.5rem' }}><strong>Email:</strong><br /><a href={`mailto:${contactDetails.email}`}>{contactDetails.email}</a></p>
               <p style={{ marginTop: '0.5rem' }}><strong>Website:</strong><br /><a href="https://uvix.in">uvix.in</a></p>
             </div>
