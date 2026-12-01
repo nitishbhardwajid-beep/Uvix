@@ -24,9 +24,8 @@ export const pageMetadata = {
     description: 'Trusted by enterprise clients globally. See how we transformed businesses with AI and intelligent automation.',
   },
   contact: {
-    title: 'Temporarily Unavailable',
-    description: 'This website is temporarily unavailable while maintenance is underway.',
-    robots: { index: false, follow: false },
+    title: 'Get Started — Uvix Technologies | Free Discovery Call',
+    description: 'Book a free 30-min discovery call. No NDAs required. In 48 hours, a technical proposal for your AI transformation.',
   },
 };
 
