@@ -7,6 +7,7 @@ export const metadata = {
 export default function MaintenancePage() {
   return (
     <main className="maintenance-page">
+      <div className="maintenance-mark" aria-hidden="true">U</div>
       <p className="maintenance-label">Scheduled maintenance</p>
       <h1>We’ll be back soon.</h1>
       <p className="maintenance-copy">
